@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.votacoa {
+    background: white;
+    padding: 20px 30px;
+    border-radius: 8px;
+    width: 300px;
+    text-align: center;
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.1);
+}
+
+.button {
+    margin: 8px 0;
+    padding: 10px;
+    width: 100%;
+    border: nome;
+    border-radius: 5px;
+    background: #007b00;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.button:hover {
+    background: #005600;
+}
+
+.Resultado{
+    margin-top: 15px;
+    font-weight: bold;
+}
